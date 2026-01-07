@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "584211166046",
+    "project_id": "seed-shop-flutter",
+    "storage_bucket": "seed-shop-flutter.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:584211166046:android:1027de8ab3aa45078d55cf",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_hatgiong"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-iW6XW4ILywuNHsPvuBgLx_xq_Pxe-yc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:584211166046:android:846b5c7447c3b0b08d55cf",
+        "android_client_info": {
+          "package_name": "com.example.seed_shop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-iW6XW4ILywuNHsPvuBgLx_xq_Pxe-yc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
